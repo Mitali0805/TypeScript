@@ -5,4 +5,4 @@ const circumferance = (diamter: number) =>{
     return Math.PI * diamter
 }
 
-console.log(circumferance(5))
+console.log(circumferance(7))
